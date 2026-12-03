@@ -1,0 +1,28 @@
+# FastAPI Backend
+fastapi==0.115.8
+uvicorn[standard]
+python-multipart
+
+# Machine Learning & OCR
+numpy
+opencv-python
+torch==2.6.0
+torchvision==0.21.0
+open_clip_torch==2.31.0
+pillow
+sentence-transformers
+scikit-learn
+
+# PDF Handling
+pdf2image==1.17.0
+
+# Google Cloud Vision OCR
+google-cloud-vision
+google-auth
+
+# Miscellaneous
+requests
+tqdm
+pandas
+matplotlib
+seaborn
